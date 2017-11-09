@@ -8,7 +8,8 @@ CyclicBarrier barrier = new CyclicBarrier(pairNum * 2+1);
 ```
 Above code means:
 >  
-the barrier will be opened(other word, tripped) when **pairNum * 2+1**,which is called **parties**, threads have invoked **barrier.await()**. Since **doWork()** is running in our main thread, so the parties number of **CyclicBarrier**should be **pairNum * 2+1**
+- Barrier will be opened(other word, tripped) when **pairNum * 2+1**,also called **parties**, threads have invoked **barrier.await()**. 
+- Since **doWork()** is running in our main thread, so the parties number of **CyclicBarrier**should be **pairNum * 2+1**
 
 
 ***
