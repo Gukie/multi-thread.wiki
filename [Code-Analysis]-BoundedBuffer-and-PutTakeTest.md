@@ -75,12 +75,12 @@ class Consumer implements Runnable {
 	}
 ```
 **Above code is designed for following intend:**
-#### Code Snippet 1
+#### 1. Code Snippet 1
 Following code is waiting all sub-tasks(here is Consumer and Producer) ready, and run at the same time.
 ```
 barrier.await();//[1]
 ```
-#### Code Snippet 2
+#### 2. Code Snippet 2
 ```
 barrier.await();//[2]
 ```
