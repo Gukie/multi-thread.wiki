@@ -84,7 +84,7 @@ barrier.await();//[1]
 ```
 barrier.await();//[2]
 ```
-Above code is waiting all sub-tasks to finished. If this code snippet is missing, following exception will be thrown since the main thread will be finished but the sub-task thread is not, so the sub-task thread will be interrupted, and InterruptedException will be thrown.
+Above code is waiting all sub-tasks to finished. If this code snippet is missing, following exception will be thrown since the main thread will be finished but the sub-task thread is not, so the sub-task thread will be interrupted, and InterruptedException will be thrown.   
 ```
 java.lang.InterruptedException
 	at java.util.concurrent.locks.AbstractQueuedSynchronizer.acquireSharedInterruptibly(Unknown Source)
